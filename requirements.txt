@@ -1,0 +1,10 @@
+google-genai
+kokoro-onnx
+openwakeword
+faster-whisper
+numpy
+pillow
+pyaudio
+pyautogui
+pyobjc-framework-Cocoa
+pyobjc-framework-ApplicationServices
