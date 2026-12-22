@@ -197,3 +197,16 @@ launchctl load ~/Library/LaunchAgents/com.jarvis.assistant.plist
 - Upgraded local speaker verification and faster Apple Silicon MPS Whisper acceleration.
 - Multi-monitor dynamic display tracking for the `AppKit` HUD.
 - Parallel tool execution and confirmation gates for sensitive system actions.
+## Interface & HUD
+
+<p align="center">
+  <img src="assets/jarvisminimized%20v1.png" alt="J.A.R.V.I.S. compact pill HUD" width="80%" />
+  <br />
+  <sub><em>Compact idle pill overlay showing status and power telemetry</em></sub>
+</p>
+
+<p align="center">
+  <img src="assets/jarvisv1.jpeg" alt="J.A.R.V.I.S. active telemetry HUD" width="80%" />
+  <br />
+  <sub><em>Active voice telemetry HUD displaying live RTT latency, CPU/MEM usage, and link state</em></sub>
+</p>
