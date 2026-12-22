@@ -1,3 +1,10 @@
+<p align="center">
+  <img src="assets/jarvisv1.jpeg" alt="J.A.R.V.I.S. active telemetry HUD" width="85%" />
+</p>
+<p align="center">
+  <img src="assets/jarvisminimized%20v1.png" alt="J.A.R.V.I.S. compact pill HUD" width="60%" />
+</p>
+
 # J.A.R.V.I.S. for macOS
 
 ![Version](https://img.shields.io/badge/version-1.0.0-00d4ff?style=flat-square)
